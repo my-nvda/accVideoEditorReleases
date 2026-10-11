@@ -18,11 +18,25 @@
       "id": "cleanunet_fp16",
       "featureId": "cleanunet_fp16",
       "title": "CleanUNet FP16 AI Noise Reduction Model",
-      "description": "High-fidelity studio quality speech enhancement model (90MB)",
-      "downloadUrl": "https://media.githubusercontent.com/media/my-nvda/accVideoEditorReleases/main/models/cleanunet_fp16.tar.bz2",
-      "version": 1
+      "description": "High-fidelity studio quality speech enhancement model (175MB)",
+      "downloadUrl": "https://github.com/my-nvda/accVideoEditorReleases/releases/download/models/cleanunet_fp16.onnx",
+      "version": 2
     }
   ],
+  "aiModelsConfig": {
+    "cleanunet_fp16": {
+      "downloadUrl": "https://github.com/my-nvda/accVideoEditorReleases/releases/download/models/cleanunet_fp16.onnx",
+      "version": 2
+    },
+    "voice_dubbing": {
+      "downloadUrl": "https://github.com/my-nvda/accVideoEditorReleases/releases/download/models/voice_dubbing.onnx",
+      "version": 2
+    },
+    "audio_stem_separator": {
+      "downloadUrl": "https://github.com/my-nvda/accVideoEditorReleases/releases/download/models/vocal_separator_model.tar.bz2",
+      "version": 2
+    }
+  },
   "featurePatches": [],
   "whitelistedDevices": {
     "btnTextBasedEditor": [
