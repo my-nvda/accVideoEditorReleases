@@ -1,7 +1,7 @@
 {
-    "versionCode": 167,
-    "versionName": "26.16.0",
-    "downloadUrl": "https://github.com/my-nvda/accVideoEditorReleases/releases/download/v26.16.0/app-release.apk",
-    "isForceUpdate": true,
-    "releaseNotes": "تم حل بعض المشاكل بناءا  على ملاحظاتكم"
+    "versionCode": 168,
+    "versionName": "26.16.1",
+    "downloadUrl": "https://github.com/my-nvda/accVideoEditorReleases/releases/download/v26.16.1/app-release.apk",
+    "isForceUpdate": false,
+    "releaseNotes": "حل مشكلة الاستجابة في مفتاح الوضع الداكن وتحديث الواجهة فورياً"
 }
